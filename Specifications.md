@@ -1,5 +1,5 @@
 # Specifications
-Brief explanation based on what, why and how
+Brief explanation of the project based on what, why and how
 
 ## Short description
 _(What is it?)_

@@ -8,8 +8,8 @@ An Android mobile application to provide a virtual keyboard and pointing device 
 
 ## Objectives
 _(Why this project?)_
-* To have control over the application data transfer between the smartphone and the host (e.g., laptop, desktop computer, Virtual Reality headset, another smartphone...), allowing more security for conducting experimental user studies
-* Initial work to create custom smartphone accessories dedicated to heavy text input while being mobile (to help combat sedentary behavior)
+* To have control over the application data transfer between the smartphone/tablet and the host device (e.g., laptop, desktop computer, Virtual Reality headset, another smartphone...), allowing more security and data analysis for conducting experimental user studies.
+* Initial work to create custom smartphone/tablet accessories dedicated to heavy text input while being mobile (to help combat sedentary behavior)
 
 ## Technic
 _(How is it made?)_

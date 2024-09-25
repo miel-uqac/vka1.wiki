@@ -1,4 +1,3 @@
-# Specifications
 Brief explanation of the project based on what, why and how
 
 ## Short description

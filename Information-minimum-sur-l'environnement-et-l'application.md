@@ -1,4 +1,4 @@
-## Information minimum sur l'environnement et l'application
+### Information minimum sur l'environnement et l'application
 
 Interface Android
 

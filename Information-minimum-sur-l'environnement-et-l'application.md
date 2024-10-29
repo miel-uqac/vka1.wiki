@@ -1,5 +1,3 @@
-### Information minimum sur l'environnement et l'application
-
 Interface Android
 
 Langage Kotlin

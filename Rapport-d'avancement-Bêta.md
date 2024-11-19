@@ -31,7 +31,7 @@
 ## Modifications
 
 ### Changements majeurs :
-- Enfin la communication et l'envoie de donneé
+- Enfin la communication et l'envoie de données
 - Transition vers une interface utilisateur entièrement en **Jetpack Compose**, permettant une expérience moderne et fluide.
 - Intégration d'une gestion des permissions USB en conformité avec les exigences des dernières versions d'Android.
 - Ajout d'un système de macros personnalisables pour enrichir l'expérience utilisateur.

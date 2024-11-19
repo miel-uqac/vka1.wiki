@@ -1,4 +1,4 @@
-# Rapport d'avancement Bêta
+# Rapport d'avancement Bêta (19/11)
 
 ## Ce qui a été implémenté/réalisé :
 - **Interface utilisateur** : 
@@ -38,7 +38,7 @@
 
 ### Changements mineurs :
 - Amélioration des messages d'état affichés sur l'écran de démarrage.
-- Personnalisation de l'icone de l'appli
+- Personnalisation de l'icône de l'appli
 
 ---
 
@@ -61,7 +61,7 @@
 ### Questions pour les testeurs :
 1. L'écran de démarrage est-il clair et compréhensible ? Les messages d'état sont-ils utiles ?
 2. La demande d'autorisation USB s'affiche-t-elle correctement et sans confusion ?
-3. L'écran principal est-il intuitif ? Les fonctionnalités sont-elles faciles à comprendre et utiliser ?
+3. L'écran principal est-il intuitif ? Les fonctionnalités sont-elles faciles à comprendre et à utiliser ?
 4. Avez-vous observé des bugs ou des comportements inattendus lors de l'utilisation des fonctionnalités ?
 5. Quelles améliorations ou nouvelles fonctionnalités proposeriez-vous ?
 

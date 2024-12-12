@@ -30,7 +30,7 @@
   - Pouvoir  arranger et personnaliser l'endroit du clavier ou des macros pour plus d'ergonomie.
 - Sauvegarder les macros localement pour une utilisation future.
 
-## Branche finale remplacée par une release (merge dans la branche main, pratique courante)
+## Branche Finale et release (main est aussi à jour sur la dernière version stable)
 **Étapes d'installation** :
 - Télécharger le code source dans Release / Version Stable (1.0)
 - Créer un apk de débug sur Android Studio Build -> Build APK(s) (pour éviter les histoires de certification etc.)

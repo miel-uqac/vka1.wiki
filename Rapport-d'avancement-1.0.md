@@ -29,3 +29,15 @@
 - Améliorer la DA pour un rendu graphique mieux pour l'utilisateur :
   - Pouvoir  arranger et personnaliser l'endroit du clavier ou des macros pour plus d'ergonomie.
 - Sauvegarder les macros localement pour une utilisation future.
+
+## Branche finale remplacée par une release (merge dans la branche main, pratique courante)
+- Télécharger le code source dans Release / Version Stable (1.0)
+- Créer un apk de débug sur Android Studio Build -> Build APK(s) (pour éviter les histoires de certification etc.)
+- Transférer le fichier sur un appareil compatible
+- À l'installation, possibilité d'analyser l'apk avec Play Protect (pas forcément utile mais cela peut rassurer...)
+- Lancer sur un appareil compatible
+- Brancher la carte par l'usb c
+- Connecter au bluetooth de Windows (Windows complique les choses parfois, faut relancer le bluetooth du PC et déconnecter reconnecter l'appareil)
+- L'application affichera le clavier et les boutons lorsque la carte est connectée, mais aucun texte ne sera reçu en cas de souci au niveau du Bluetooth (voir pilotes bluetooth)
+(à préciser, le module est compatible avec les claviers AZERTY et QWERTY, mais certains caractères spéciaux et émojis peuvent mettre en erreur la carte, elle clignotera rouge, alors il suffira de débrancher et rebrancher l'appareil)
+- En cas de problème plus avancé, n'hésitez pas à envoyer un message, nous ferons notre possible

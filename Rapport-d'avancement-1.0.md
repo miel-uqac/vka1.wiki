@@ -19,6 +19,7 @@
   - Retrait des TODO inutiles et divers codes en commentaires
   - Migration technique (prise en charge des anciennes et dernières version Android, màj libraries et gradle)
 - Tests d'utilisabilité
+- Tests unitaires manuels (à chaque ajout)
 
 
 ## Ce qui reste à faire :

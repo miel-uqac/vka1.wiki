@@ -23,7 +23,7 @@
 
 
 ## Ce qui reste à faire :
-- Tests Unitaires à automatiser
+- Tests Unitaires à automatiser (avec un coverage à estimer)
 - Documentation utilisateur plus avancée (pour faciliter l'installation, obtenir des retours pour les bugs etc.)
 - Améliorer la gestion des erreurs pour les rendre plus accessibles dans l'interface utilisateur.
 - Améliorer la DA pour un rendu graphique mieux pour l'utilisateur :

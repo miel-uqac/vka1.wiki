@@ -35,7 +35,7 @@
 - Télécharger le code source dans Release / Version Stable (1.0)
 - Créer un apk de débug sur Android Studio Build -> Build APK(s) (pour éviter les histoires de certification etc.)
 - Transférer le fichier sur un appareil compatible
-- À l'installation, possibilité d'analyser l'apk avec Play Protect (pas forcément utile mais cela peut rassurer...)
+- À l'installation, possibilité d'analyser l'apk avec Play Protect (pas indispensable mais cela peut rassurer...)
 - Lancer sur un appareil compatible
 - Brancher la carte par l'usb c
 - Connecter au bluetooth de Windows (Windows complique les choses parfois, faut relancer le bluetooth du PC et déconnecter reconnecter l'appareil)

@@ -50,4 +50,4 @@
 - Les participants ont trouvé des problèmes dans l'envoi d'émojis et certains caractères spéciaux, il s'agit d'un problème encore existant aujourd'hui
 - Les participants ont trouvé l'application simple à l'utilisation
 
-Pour terminer, on peut relever que les notes sont plutôt moyennes, ce que nous pourrions attribuer à un manque d'intérêt de l'application. L'ajout de la souris, de macros et autres éléments rendrait l'application plus intéressantes pour les utilisateurs.
+Pour terminer, on peut relever que les notes sont plutôt moyennes lors de la bêta, ce que nous pourrions attribuer à un manque d'intérêt de l'application. L'ajout de la souris, de macros et autres éléments rendrait l'application plus intéressantes pour les utilisateurs.

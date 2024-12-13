@@ -42,3 +42,10 @@
 - L'application affichera le clavier et les boutons lorsque la carte est connectée, mais aucun texte ne sera reçu en cas de souci au niveau du Bluetooth (voir pilotes bluetooth)
 (à préciser, le module est compatible avec les claviers AZERTY et QWERTY, mais certains caractères spéciaux et émojis peuvent mettre en erreur la carte, elle clignotera rouge, alors il suffira de débrancher et rebrancher l'appareil)
 - En cas de problème plus avancé, n'hésitez pas à envoyer un message, nous ferons notre possible
+
+## Tests d'utilisabilité
+![image](https://github.com/user-attachments/assets/f573d56e-80a9-48d0-b81c-4b40ffe039f6)
+
+- Les participants ont relevé des problèmes avec le clavier lors de la beta, nous avons trouvé une solution dans la version finale
+- Les participants ont trouvé des problèmes dans l'envoi d'émojis et certains caractères spéciaux, il s'agit d'un problème encore existant aujourd'hui
+- Les participants ont trouvé l'application simple à l'utilisation
